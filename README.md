@@ -1,2 +1,15 @@
 # Orders
-System Design Through the Eyes of a Develope Curator: Evgeny Suleymanov
+
+Репозиторий проекта Orders и самопроверки по модулям.
+
+## Структура
+- `docs/requirements/` — таблица SLO и расчёты нагрузки/бюджетов
+- `docs/diagrams/c4/` — схемы C4 (PlantUML + PNG)
+- `docs/adr/` — архитектурные решения
+- `docs/m1/replay.md` — разбор заказа 71 и повторов
+
+## Как открыть схемы
+Откройте `.puml` в PlantUML-редакторе или смотрите готовые `.png`.
+
+## Как повторить расчёты
+Все формулы и входные данные приведены в `docs/requirements/load-and-budgets.md`.
